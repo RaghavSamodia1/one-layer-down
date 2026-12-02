@@ -316,8 +316,8 @@
   <div class="sub">Automotive market analysis &middot; Raghav Samodia &middot; mid-2026</div>
   <div class="note">
     Every European volume figure here comes from the EEA CO<sub>2</sub> monitoring census under
-    Regulation (EU) 2019/631 — the statutory record of all 10,833,597 cars registered in the EU
-    in 2025 — normalised to nameplates and cross-checked against Kraftfahrt-Bundesamt
+    Regulation (EU) 2019/631, the statutory record of all 10,833,597 cars registered in the EU
+    in 2025, normalised to nameplates and cross-checked against Kraftfahrt-Bundesamt
     registrations for the German slice. <b>71 of 77 comparable nameplates reconcile within
     &plusmn;5%</b>; the six that do not are flagged rather than reconciled away.
     Where a piece rests on secondary sources instead, its methodology note says so.
@@ -329,20 +329,20 @@
   </div>
 </header>
 
-<div class="nav"><a href="../">Contents</a><a href="./" class="on">Atlas &mdash; 171 nameplates</a></div>
+<div class="nav"><a href="../">Contents</a><a href="./" class="on">Atlas: 171 nameplates</a></div>
 
 
 <section id="atlas" class="view on">
 <div class="atlasnote">
   <div class="sub">Europe D-segment and above &middot; on sale Western Europe, mid-2026 &middot; 171 nameplates</div>
-  Size classes follow a length rule, banded separately by body — a Superb at 4.91&thinsp;m is a
+  Size classes follow a length rule, banded separately by body: a Superb at 4.91&thinsp;m is a
   D saloon while an X5 at 4.94&thinsp;m is an E SUV, so one set of bands cannot serve both.
   <b>Saloon/estate:</b> C/D under 4.70, D 4.70–4.95, E 4.95–5.15, F above.
   <b>SUV:</b> C/D under 4.60, D 4.60–4.85, E 4.85–5.10, F above.
   Range Rover is the one deliberate exception, held at F on positioning rather than length.
   Lengths are not yet sourced, so the rule is applied consistently but not verifiably.
   <br><br>
-  Classified by size class regardless of body — the JATO convention. KBA treats
+  Classified by size class regardless of body, the JATO convention. KBA treats
   <i>SUVs</i> and <i>Geländewagen</i> as segments in their own right and therefore excludes every
   SUV from <i>Mittelklasse</i>, <i>Obere Mittelklasse</i> and <i>Oberklasse</i>. Switch views to see
   how much the count moves. State the rule before stating the number.
@@ -389,21 +389,21 @@
 
 <footer>
   <b>What this atlas is for.</b> Count the D-segment saloons and estates offered by European
-  <i>volume</i> brands and the number is close to zero — Ford, Renault, Opel, Mazda and Honda have all
+  <i>volume</i> brands and the number is close to zero: Ford, Renault, Opel, Mazda and Honda have all
   withdrawn, and Stellantis is down to two end-of-life candidates. The mainstream did not lose the
   segment; it left. The premium brands inherited an uncontested field, and in 2025 they earned roughly
   5% on it while <i>Obere Mittelklasse</i> grew 37.3% in Germany.
   <br><br>
   <b>Volumes.</b> EU 2025 registrations from the EEA CO2 monitoring census under Regulation
-  (EU) 2019/631 — a legally mandated record of every new car registered in the EU, 10,833,597 rows.
+  (EU) 2019/631, a legally mandated record of every new car registered in the EU, 10,833,597 rows.
   Commercial names are filed variant-level and inconsistently, so each nameplate is matched by
   per-brand pattern and then checked against KBA FZ 11 for the German slice. A green tick means two
   independent official sources agree within 5%; a red figure means they do not and the number should
-  not be used. A dash means Germany has no separate KBA row, so <i>no independent check exists</i> —
+  not be used. n/a means Germany has no separate KBA row, so <i>no independent check exists</i>:
   those figures come from the same pipeline that was 25% wrong on the E-Class until validation caught
   it, and should be treated as unverified rather than as data.
   <br><br>
-  <b>Assembly region.</b> Where the European-market car is built, not where the brand is from — a BMW
+  <b>Assembly region.</b> Where the European-market car is built, not where the brand is from: a BMW
   X5 is NA, a Cupra Tavascan and a Tesla Model 3 are CN, a Hyundai Tucson and a Kia Sportage are EU.
   This is <i>not</i> in the census: the EEA <code>Mh</code> field holds the type-approval holder, so an
   X5 reads &ldquo;BMW GMBH&rdquo; despite coming from Spartanburg and a RAV4 reads &ldquo;Toyota Motor
@@ -413,7 +413,7 @@
   <br><br>
   <b>Before publishing anything from this:</b> every EOL flag needs a live configurator check, Audi's
   post-2024 nomenclature is unreliable, Volvo saloon availability varies by market, and Chinese brand
-  availability changes quarterly. Verification route is free — KBA <i>Modellreihen</i> tables for
+  availability changes quarterly. Verification route is free: KBA <i>Modellreihen</i> tables for
   official German volumes, manufacturer configurators for what is currently orderable.
 </footer>
 
@@ -640,11 +640,11 @@ function render(){
   const ban=document.getElementById("banner");
   if(state.kba){
     ban.className="banner on";
-    ban.textContent="KBA view: SUVs and Geländewagen are separate segments in the German classification, so every SUV is excluded — "
+    ban.textContent="KBA view: SUVs and Geländewagen are separate segments in the German classification, so every SUV is excluded: "
       +M.filter(m=>m.body==="suv").length+" nameplates drop out. This is the view that reconciles against KBA registration data.";
   } else if(!state.border){
     ban.className="banner on";
-    ban.textContent="C/D borderline models excluded — "+M.filter(m=>m.bl).length
+    ban.textContent="C/D borderline models excluded: "+M.filter(m=>m.bl).length
       +" nameplates drop out. Whether these are in or out is the single largest swing factor in any count of this segment.";
   } else { ban.className="banner"; }
 
@@ -656,7 +656,7 @@ function render(){
     if(!set.length) continue;
     html+='<div class="grouphead"><h2>'+g+'</h2><span class="n">'+set.length+' nameplates</span></div><table>';
     for(const m of set){
-      var chk = m.delta===null ? '<span class="none">—</span>'
+      var chk = m.delta===null ? '<span class="none">n/a</span>'
         : (Math.abs(m.delta)<=5 ? '<span class="ok">✓ '+(m.delta>0?"+":"")+m.delta+"%</span>"
                                 : '<span class="warn2">'+(m.delta>0?"+":"")+m.delta+"%</span>");
       html+='<tr><td class="brand">'+m.brand+'</td><td class="model">'+m.model+'</td>'

@@ -303,6 +303,15 @@
     border-top:1px solid var(--rule);font-family:var(--mono);font-size:10px;letter-spacing:.06em}
   .series a{color:var(--navy);text-decoration:none;max-width:48%}
   .series a.next{margin-left:auto;text-align:right}
+  .mast{margin:6px 0 30px;padding-bottom:22px;border-bottom:1px solid var(--rule);font-family:var(--serif)}
+  .mast h1{font-size:34px;font-weight:600;letter-spacing:-.015em;line-height:1.1;margin:0 0 14px}
+  .mast p{font-size:17px;line-height:1.55;color:var(--ink-2);margin:0 0 10px;max-width:38rem}
+  .mast .by{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--grey);margin:14px 0 0}
+  .method{margin:34px 0 18px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0}
+  .method summary{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:var(--ink-2);cursor:pointer}
+  .method summary:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+  .method[open] summary{margin-bottom:14px}
+  .method p{font-size:13.5px;line-height:1.55;color:var(--ink-2)}
   .foot{max-width:52rem;margin:0 auto;padding:0 26px 46px;font-family:var(--mono);font-size:9.5px;
     letter-spacing:.12em;text-transform:uppercase;color:var(--grey)}
   .foot a{color:var(--ink-2)}
