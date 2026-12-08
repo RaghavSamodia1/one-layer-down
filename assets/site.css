@@ -312,6 +312,21 @@
   .method summary:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
   .method[open] summary{margin-bottom:14px}
   .method p{font-size:13.5px;line-height:1.55;color:var(--ink-2)}
+  .tochome{margin:-4px 0 14px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em}
+  .tochome a{color:var(--navy);text-decoration:none}
+  .tochome a:hover,.start a:hover,.inseries a:hover,a.crumb-g:hover{text-decoration:underline}
+  a.crumb-g{color:inherit;text-decoration:none}
+  .mast .kicker{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin:0 0 10px}
+  .mast .start{margin:18px 0 0;font-family:var(--mono);font-size:11px;letter-spacing:.04em}
+  .mast .start a{color:var(--navy);text-decoration:none}
+  .tocg ol.parts{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+  .tocp{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);margin-bottom:4px}
+  .inseries{margin:22px 0 0;padding:14px 16px;background:var(--panel);font-family:var(--mono);font-size:10.5px;letter-spacing:.03em;line-height:1.5}
+  .inseries-h{margin:0 0 8px;color:var(--ink-2)}
+  .inseries a{color:var(--navy);text-decoration:none}
+  .inseries ol{margin:0;padding-left:20px}
+  .inseries li{margin:3px 0}
+  .inseries li.here{color:var(--ink);font-weight:600}
   .foot{max-width:52rem;margin:0 auto;padding:0 26px 46px;font-family:var(--mono);font-size:9.5px;
     letter-spacing:.12em;text-transform:uppercase;color:var(--grey)}
   .foot a{color:var(--ink-2)}
