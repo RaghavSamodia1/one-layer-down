@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Europe D-segment and above atlas · One Layer Down</title>
-<meta name="description" content="All 171 D-segment-and-above nameplates on sale in Western Europe in mid-2026, with EU registration volumes from the EEA census, manufacturing continent and the KBA cross-check. Filterable.">
+<title>Europe&rsquo;s bigger cars: the atlas · One Layer Down</title>
+<meta name="description" content="Every mid-size and larger car on sale in Western Europe in mid-2026: 171 nameplates, with EU sales in 2025, where each is built and who builds it. The data behind Europe moved upmarket and almost nobody got paid.">
 <link rel="canonical" href="https://raghavsamodia1.github.io/one-layer-down/atlas/">
 <meta name="author" content="Raghav Samodia">
 <meta name="color-scheme" content="light">
-<meta property="og:title" content="Europe D-segment and above atlas · One Layer Down">
+<meta property="og:title" content="Europe’s bigger cars: the atlas · One Layer Down">
 <meta property="og:description" content="171 nameplates, EU volumes, manufacturing continent and the KBA cross-check.">
 <meta property="og:type" content="website">
 <style>
@@ -312,25 +312,22 @@
 <body>
 
 <header>
-  <h1>One Layer Down</h1>
-  <div class="sub">Automotive market analysis &middot; Raghav Samodia &middot; mid-2026</div>
+  <h1>Europe&rsquo;s bigger cars: the atlas</h1>
+  <div class="sub">171 nameplates on sale in Western Europe, mid-2026 &middot; Raghav Samodia</div>
   <div class="note">
-    Every European volume figure here comes from the EEA CO<sub>2</sub> monitoring census under
-    Regulation (EU) 2019/631, the statutory record of all 10,833,597 cars registered in the EU
-    in 2025, normalised to nameplates and cross-checked against Kraftfahrt-Bundesamt
-    registrations for the German slice. <b>71 of 77 comparable nameplates reconcile within
-    &plusmn;5%</b>; the six that do not are flagged rather than reconciled away.
-    Where a piece rests on secondary sources instead, its methodology note says so.
+    Every mid-size and larger car on sale in Western Europe in mid-2026, from a BMW 3 Series or a
+    Skoda Superb upwards: 171 nameplates, with how many each sold in the EU in 2025, where it is
+    built and who builds it. Filter by size, by where it comes from and by brand.
     <br><br>
-    The pieces written to the current standard separate what is <b>reported</b> from what is
-    <b>derived</b> from what is <b>judgement</b>, and close with the signal that would show them
-    to be wrong. Earlier work does not, and is grouped and labelled as such at the foot of the
-    contents. The atlas carries all 171 D-segment-and-above nameplates on sale.
+    It is the evidence for one piece, a tab away: why European buyers moved to bigger, dearer cars
+    and who got paid for it. The volumes come from the EU&rsquo;s own record of every new car
+    registered in 2025 (10,833,597 of them, from the EEA CO<sub>2</sub> census under Regulation
+    (EU) 2019/631), checked against Germany&rsquo;s registration office, the KBA. <b>71 of 77
+    nameplates that can be compared agree within &plusmn;5%</b>; the six that don&rsquo;t are flagged.
   </div>
 </header>
 
-<div class="nav"><a href="../">Contents</a><a href="./" class="on">Atlas: 171 nameplates</a></div>
-
+<div class="nav"><a href="./" class="on">Atlas: 171 nameplates</a><a href="../where-europes-growth-went/">The piece: Europe moved upmarket and almost nobody got paid</a><a href="../">Contents</a></div>
 
 <section id="atlas" class="view on">
 <div class="atlasnote">
@@ -685,13 +682,11 @@ buildFilters(); render();
 /* nav-toggle:start */
 const navBtns=[...document.querySelectorAll('.nav button')];
 function show(which){
-  // the nav only has Contents and Atlas, so a piece leaves Contents lit
-  const top = document.getElementById(which) && which!=='atlas' ? 'contents' : which;
-  navBtns.forEach(b=>b.classList.toggle('on', b.dataset.view===top));
+  navBtns.forEach(b=>b.classList.toggle('on', b.dataset.view===which));
   document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on', s.id===which));
   window.scrollTo(0,0);
 }
-// contents entries and the back link carry data-view too
+// the back link carries data-view too
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=e=>{e.preventDefault();show(b.dataset.view);});
 /* nav-toggle:end */
 </script>
