@@ -7,8 +7,17 @@
     <description>Raghav Samodia on the car business: who really built the car, who paid for it and what the buyer got. Arguments that take a side and say what would prove them wrong.</description>
     <language>en-gb</language>
     <copyright>Copyright 2026 Raghav Samodia</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 08:00:00 +0000</lastBuildDate>
     <image><url>https://raghavsamodia1.github.io/one-layer-down/assets/apple-touch-icon.png</url><title>One Layer Down</title><link>https://raghavsamodia1.github.io/one-layer-down/</link></image>
+    <item>
+      <title>China has overtaken Japan in Europe, and Japan helped</title>
+      <link>https://raghavsamodia1.github.io/one-layer-down/japan-in-europe/</link>
+      <guid isPermaLink="true">https://raghavsamodia1.github.io/one-layer-down/japan-in-europe/</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+      <dc:creator>Raghav Samodia</dc:creator>
+      <category>Buyers and markets</category>
+      <description>Europe held Japan's carmakers to about a tenth of its market for a generation. They're back near that now, and Chinese brands have passed them. Nearly half of last year's fall came from cars Japan stopped selling.</description>
+    </item>
     <item>
       <title>Volvo should spend its crisis taking Audi's seat</title>
       <link>https://raghavsamodia1.github.io/one-layer-down/volvo-can-replace-audi/</link>
@@ -154,13 +163,13 @@
       <description>BYD wants a French factory that Mercedes used to own. Geely is moving into Ford's plant in Spain. With so many old names losing money, this is the best chance in decades to take customers off them, and most carmakers are sitting it out.</description>
     </item>
     <item>
-      <title>Europe's made-here rule would turn Honda into a tenant</title>
+      <title>Honda should fill Europe's showrooms with its strangest cars from everywhere</title>
       <link>https://raghavsamodia1.github.io/one-layer-down/made-in-europe-by-someone-else/</link>
       <guid isPermaLink="true">https://raghavsamodia1.github.io/one-layer-down/made-in-europe-by-someone-else/</guid>
       <pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
       <dc:creator>Raghav Samodia</dc:creator>
       <category>Company by company</category>
-      <description>Brussels wants cars sold in Europe to be built in Europe. Honda sells too few there to fill a factory. So a rule meant to bring Honda back would make it another carmaker's customer.</description>
+      <description>Honda's European sales have almost halved in a decade, and its boss says he won't chase volume. He's right. A kei car from Japan, an electric SUV from India and a Prelude make a better plan than a factory Honda can't fill.</description>
     </item>
     <item>
       <title>JLR gave the family SUV to Defender and left Discovery with nothing</title>
@@ -269,15 +278,6 @@
       <dc:creator>Raghav Samodia</dc:creator>
       <category>What a carmaker still owns</category>
       <description>Ford went from second to twelfth among Europe's car brands in nine years. It now gets its cars' foundations from Volkswagen, Renault and Geely. Its vans still beat everyone's.</description>
-    </item>
-    <item>
-      <title>Renting a factory from Geely looks cheapest. It costs you a market</title>
-      <link>https://raghavsamodia1.github.io/one-layer-down/the-manufacturing-merchants/</link>
-      <guid isPermaLink="true">https://raghavsamodia1.github.io/one-layer-down/the-manufacturing-merchants/</guid>
-      <pubDate>Tue, 01 Sep 2026 08:00:00 +0000</pubDate>
-      <dc:creator>Raghav Samodia</dc:creator>
-      <category>What a carmaker still owns</category>
-      <description>Magna wants your money. A rival carmaker wants some control. Geely wants a way into your market, and it will look like the cheapest of the three.</description>
     </item>
   </channel>
 </rss>
